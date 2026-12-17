@@ -13,6 +13,7 @@ import { teasAcademySet20 } from './teas-academy-set20';
 import { nur404wObstetricsMaternity } from './nur404w-obstetrics-maternity';
 import { adultHealthMedSurg } from './adult-health-med-surg';
 import { nclexRnReadinessTest1 } from './nclex-rn-readiness-test-1';
+import { nclexRnReadinessTest2 } from './nclex-rn-readiness-test-2';
 
 export interface ExamInfo {
   id: string;
@@ -41,6 +42,7 @@ console.log('TEAS Academy Set 20 questions:', teasAcademySet20?.questions?.lengt
 console.log('NUR404W Obstetrics Maternity questions:', nur404wObstetricsMaternity?.questions?.length || 0);
 console.log('Adult Health Med-Surg questions:', adultHealthMedSurg?.questions?.length || 0);
 console.log('NCLEX-RN Readiness Test 1 questions:', nclexRnReadinessTest1?.questions?.length || 0);
+console.log('NCLEX-RN Readiness Test 2 questions:', nclexRnReadinessTest2?.questions?.length || 0);
 
 export const allScrapedExams: ExamInfo[] = [
   {
@@ -169,6 +171,15 @@ export const allScrapedExams: ExamInfo[] = [
     totalQuestions: 150,
     scrapedDate: '2024-01-15',
     questions: nclexRnReadinessTest1?.questions || []
+  },
+  {
+    id: 'nclex-rn-readiness-test-2-20240115',
+    title: 'NCLEX-RN Readiness Test 2 (2024-01-15)',
+    category: 'NCLEX',
+    subcategory: 'Practice',
+    totalQuestions: 150,
+    scrapedDate: '2024-01-15',
+    questions: nclexRnReadinessTest2?.questions || []
   }
 ];
 
