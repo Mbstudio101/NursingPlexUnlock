@@ -15,6 +15,7 @@ import { adultHealthMedSurg } from './adult-health-med-surg';
 import { nclexRnReadinessTest1 } from './nclex-rn-readiness-test-1';
 import { nclexRnReadinessTest2 } from './nclex-rn-readiness-test-2';
 import { nclexRnReadinessTest3 } from './nclex-rn-readiness-test-3';
+import { nclexRnReadinessTest18 } from './nclex-rn-readiness-test-18';
 
 export interface ExamInfo {
   id: string;
@@ -45,6 +46,7 @@ console.log('Adult Health Med-Surg questions:', adultHealthMedSurg?.questions?.l
 console.log('NCLEX-RN Readiness Test 1 questions:', nclexRnReadinessTest1?.questions?.length || 0);
 console.log('NCLEX-RN Readiness Test 2 questions:', nclexRnReadinessTest2?.questions?.length || 0);
 console.log('NCLEX-RN Readiness Test 3 questions:', nclexRnReadinessTest3?.questions?.length || 0);
+console.log('NCLEX-RN Readiness Test 18 questions:', nclexRnReadinessTest18?.questions?.length || 0);
 
 export const allScrapedExams: ExamInfo[] = [
   {
@@ -191,6 +193,15 @@ export const allScrapedExams: ExamInfo[] = [
     totalQuestions: 150,
     scrapedDate: '2024-01-15',
     questions: nclexRnReadinessTest3?.questions || []
+  },
+  {
+    id: 'nclex-rn-readiness-test-18-20240115',
+    title: 'NCLEX-RN Readiness Test 18 (2024-01-15)',
+    category: 'NCLEX',
+    subcategory: 'Practice',
+    totalQuestions: 208,
+    scrapedDate: '2024-01-15',
+    questions: nclexRnReadinessTest18?.questions || []
   }
 ];
 
