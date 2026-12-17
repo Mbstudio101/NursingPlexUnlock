@@ -12,6 +12,7 @@ import { atiDosageCalculationMaternalNewborn } from './ati-dosage-calculation-ma
 import { teasAcademySet20 } from './teas-academy-set20';
 import { nur404wObstetricsMaternity } from './nur404w-obstetrics-maternity';
 import { adultHealthMedSurg } from './adult-health-med-surg';
+import { nclexRnReadinessTest1 } from './nclex-rn-readiness-test-1';
 
 export interface ExamInfo {
   id: string;
@@ -39,6 +40,7 @@ console.log('ATI Dosage Calculation Maternal Newborn questions:', atiDosageCalcu
 console.log('TEAS Academy Set 20 questions:', teasAcademySet20?.questions?.length || 0);
 console.log('NUR404W Obstetrics Maternity questions:', nur404wObstetricsMaternity?.questions?.length || 0);
 console.log('Adult Health Med-Surg questions:', adultHealthMedSurg?.questions?.length || 0);
+console.log('NCLEX-RN Readiness Test 1 questions:', nclexRnReadinessTest1?.questions?.length || 0);
 
 export const allScrapedExams: ExamInfo[] = [
   {
@@ -158,6 +160,15 @@ export const allScrapedExams: ExamInfo[] = [
     totalQuestions: 49,
     scrapedDate: '2024-01-15',
     questions: adultHealthMedSurg?.questions || []
+  },
+  {
+    id: 'nclex-rn-readiness-test-1-20240115',
+    title: 'NCLEX-RN Readiness Test 1 (2024-01-15)',
+    category: 'NCLEX',
+    subcategory: 'Practice',
+    totalQuestions: 150,
+    scrapedDate: '2024-01-15',
+    questions: nclexRnReadinessTest1?.questions || []
   }
 ];
 
